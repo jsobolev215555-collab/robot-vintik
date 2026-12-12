@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="color-scheme" content="light">
+<title>Робот Винтик — игра-программатор</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" id="logo"></div>
+      <div class="brandText">
+        <h1>Робот Винтик</h1>
+        <p>игра-программатор</p>
+      </div>
+    </div>
+    <div class="topActions">
+      <div class="navBtns">
+        <button class="iconBtn nav" id="btnPrev" title="Предыдущее задание">‹</button>
+        <button class="iconBtn nav" id="btnNextTask" title="Следующее задание">›</button>
+      </div>
+      <button class="chip" id="btnLevels" title="Выбрать уровень">
+        <span id="lvlLabel">Уровень 1</span>
+        <span class="chipNum" id="taskCounter">1 / 26</span>
+      </button>
+      <button class="iconBtn hint" id="btnHint" title="Подсказка">?</button>
+      <button class="iconBtn" id="btnMenu" title="Для специалиста">☰</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="stage">
+      <div class="taskbar">
+        <div class="taskbarLeft">
+          <span class="badge" id="badgeLevel">Уровень 1</span>
+          <div style="min-width:0">
+            <div class="taskTitle" id="taskTitle">—</div>
+            <div class="taskGoal" id="taskGoal">—</div>
+          </div>
+        </div>
+        <button class="ghostBtn" id="btnPick">Все задания</button>
+      </div>
+
+      <div class="boardArea" id="boardArea">
+        <div class="board" id="board">
+          <div class="grid" id="grid"></div>
+        </div>
+        <div class="speech" id="speech"></div>
+      </div>
+
+      <div class="rulebar" id="rulebar"></div>
+
+      <div class="status" id="status">Выложи программу и нажми «Запуск»</div>
+    </section>
+
+    <section class="panel">
+      <div class="stripRow">
+        <div class="stripLabel">Программа</div>
+        <div class="strip" id="strip"></div>
+      </div>
+      <div class="paletteRow">
+        <div class="palette" id="palette"></div>
+        <div class="actions">
+          <button class="btnClear" id="btnMode" title="Пошаговый режим: каждая карточка сразу выполняется">Режим: сразу</button>
+          <button class="btnClear" id="btnClear">Очистить</button>
+          <button class="btnLaunch" id="btnLaunch">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>
+            Запуск
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal" id="modal"></div>
+</div>
+
+<script src="core.js"></script>
+<script src="curated.js"></script>
+<script src="generated.js"></script>
+<script src="levels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
